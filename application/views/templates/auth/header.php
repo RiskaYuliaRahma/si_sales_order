@@ -55,7 +55,6 @@
 		z-index:0;
 	}
 
-	/* Supaya isi tampil di atas background */
 	.container,
 	.row{
 		position:relative;
