@@ -8,7 +8,7 @@
 		<div class="row mb-3">
 			<div class="col-md-4">
 				<form method="get" class="d-flex">
-					<input class="form-control me-2" type="text" name="search" placeholder="Cari pelanggan..." value="<?= $search ?>">
+					<input class="form-control me-2" type="text" name="search" placeholder="Cari Pelanggan" value="<?= $search ?>">
 					<button class="btn btn-primary" type="submit">Cari</button>
 					<?php if ($search): ?>
 					<a href="<?= site_url('customers') ?>" class="btn btn-secondary ms-2">Reset</a>
